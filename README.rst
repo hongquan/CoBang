@@ -252,6 +252,12 @@ These applications were born after CoBang, that is why they are not mentioned in
 - `Decoder`_: Scan and generate QR code. Built with GTK4 and targeting Flatpak environment.
 - `Megapixels`_: Camera application for Linux phones. The only one can access PinePhone camera. Can read QR code.
 
+Related projects
+++++++++++++++++
+
+- `Tapirscan`_: Barcode and QR code scanning library, written in Rust, with a Python package.
+  It reads 40+ formats, finds several codes per image, and handles small, blurred or rotated codes.
+
 
 Credit
 ++++++
@@ -293,4 +299,5 @@ Credit
 .. _lucide_license: https://lucide.dev/license
 .. _nu: https://www.nushell.sh/
 .. _xdg-desktop-portal: https://flatpak.github.io/xdg-desktop-portal/
+.. _Tapirscan: https://tapirscan.dev
 ..
